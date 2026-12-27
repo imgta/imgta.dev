@@ -9,17 +9,17 @@
   ],
   "ignoreExportsUsedInFile": true,
   "rules": {
-    "unused-types": "off",
-    "unused-files": "off",
-    "unused-exports": "off",
-    "unused-dependencies": "off",
-    "unused-dependency-overrides": "off",
-    "unused-dev-dependencies": "off",
-    "dev-dependencies-in-production": "off",
-    "unresolved-imports": "warn"
+    "unused-type": "off",
+    "unused-file": "off",
+    "unused-export": "off",
+    "unused-dependency": "warn",
+    "unused-dependency-override": "warn",
+    "unused-dev-dependency": "warn",
+    "unresolved-import": "warn",
+    "dev-dependency-in-production": "warn"
   },
-  "duplicates": {
-    "mode": "mild",
+  "duplication": {
+    "mode": "exact",
     "minTokens": 50,
     "minLines": 5,
     "minOccurrences": 3
