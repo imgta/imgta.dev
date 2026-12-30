@@ -28,4 +28,4 @@ minimumReleaseAgeExclude:
 - "@fallow-cli/win32-arm64-msvc@4.0.1"
 - "@fallow-cli/win32-x64-msvc@4.0.1"
 - fallow@4.0.1
-- seroval@1.9.7 || 1.9.8 || 1.9.10
+- seroval@1.9.12
