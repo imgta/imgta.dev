@@ -182,13 +182,13 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  baseline-browser-mapping: 2.11.46
-  browserslist: 4.30.0
+  baseline-browser-mapping: 2.11.47
+  browserslist: 4.30.1
   diff: 10.0.1
   nanoid: 6.0.2
   picomatch: 4.0.7
   postcss: 8.5.35
-  seroval: 1.9.12
+  seroval: 1.9.14
   source-map-js: 1.3.0
   zod: 4.6.7
 
@@ -258,8 +258,8 @@ importers:
         specifier: 1.0.0
         version: 1.0.0
       fallow:
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 4.3.0
+        version: 4.3.0
       oxfmt:
         specifier: 0.85.0
         version: 0.85.0
@@ -273,8 +273,8 @@ importers:
         specifier: 4.3.5
         version: 4.3.5
       tsrs:
-        specifier: 7.1.0
-        version: 7.1.0
+        specifier: 7.1.2
+        version: 7.1.2
       tw-animate-css:
         specifier: 1.5.0
         version: 1.5.0
@@ -437,47 +437,47 @@ packages:
       '@types/react':
         optional: true
 
-  '@fallow-cli/darwin-arm64@4.1.0':
-    resolution: {integrity: sha512-25F7pk3sz8J2w6CLmikfCCp7wbNqmW5Q+wIWUqMcZKj9b7B0mb1dNHA4ZRnQG1e42/ZfwafAnq0oa608fvicSw==}
+  '@fallow-cli/darwin-arm64@4.3.0':
+    resolution: {integrity: sha512-2dYZvUvXJ2pHN643+nydCnbh78X3KgmlLU+p0j5S9VQ4Ivmm2PYnaXFtrAjFyBaqcgFQk4JWeG66tzynbipn4g==}
     cpu: [arm64]
     os: [darwin]
 
-  '@fallow-cli/darwin-x64@4.1.0':
-    resolution: {integrity: sha512-97xqEnqzpb73sxzL84hSW40qh2oDnRYQyfO0MUSe9R16nw5w+HVeAtJiu2wzeDmfP+JowDm6UpKPow6FMyJ1wQ==}
+  '@fallow-cli/darwin-x64@4.3.0':
+    resolution: {integrity: sha512-FmjKIGcOORwlldbHExJLJfID7f5cZEl2uygQcJmCFXiIDp5ZEwe7Mal6VbJIvr4RqqpzliuS9poJbkXmkNMIEg==}
     cpu: [x64]
     os: [darwin]
 
-  '@fallow-cli/linux-arm64-gnu@4.1.0':
-    resolution: {integrity: sha512-R8kWzvILF+9gR27TlA29FW5wDBj9ow0YpoPLURNx2H5gGV1z2zbmCV81J+QihwH+/rTS/UqUZg+qeJ2jz/SRsg==}
+  '@fallow-cli/linux-arm64-gnu@4.3.0':
+    resolution: {integrity: sha512-22UwZ3dRf/TiEsDz7zMpYl8RbTCAiNsn4j7h+oVJDnAv2GvWOYRjKJegnSeTaMai2aiUOF2IAkRuMMgpo3wgFg==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@fallow-cli/linux-arm64-musl@4.1.0':
-    resolution: {integrity: sha512-dm0qTGqKdWZKgm5UkwKCWZ7G4S6U9DJ5PYKeXTrWosoM/AhgTsawZF8a5whvqPXpOZ+jctS46o78fGWeLldLCw==}
+  '@fallow-cli/linux-arm64-musl@4.3.0':
+    resolution: {integrity: sha512-yQkjbf4u07f1v/RoXhO0oGYZpYDMM3Ozkrq5qu0+kfB3UEv/1F304bcOATn5mtgLVN2Cw19tNW+PmCU85qOqKA==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@fallow-cli/linux-x64-gnu@4.1.0':
-    resolution: {integrity: sha512-+DfrmxbND/EeqAvdMteZS/gSd15xRNqnhmKK/4cZ0sdI9clmdU8hX6AJjREp1kuR6MZlzRDRHJ2Q3rwwto3IvA==}
+  '@fallow-cli/linux-x64-gnu@4.3.0':
+    resolution: {integrity: sha512-/h4D0BS7ctFkcZhaklInhufzZN0ubgZrmpEgdH0Yv5MhmjJc9v1yGURPdv6oqEbQGDVEhydDS+AHtdKTRomVdQ==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@fallow-cli/linux-x64-musl@4.1.0':
-    resolution: {integrity: sha512-4PWA5fRXvx1uB1kP6qtMPoMrBr/tj9N8SZ9xBARWRwZRj+tgUc9H6J/myR9kfzbVP8WNrYBrrypI7ncL5vrq/A==}
+  '@fallow-cli/linux-x64-musl@4.3.0':
+    resolution: {integrity: sha512-e/dReJdcSowR3iDawLaM9gl+FM49wm0XkuuwsY+/hfEsFPkR150ZW/ncWfRbfkDA9RzmywLNF9RZm2Q3bL/sJg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@fallow-cli/win32-arm64-msvc@4.1.0':
-    resolution: {integrity: sha512-iyOJi51YB/whKUnGvh7/nCnE6a+egNhieH37i68UvrGKcRms5xuG+unMNggDb+7CMw/CBoo2knrYC6h9MVHcBQ==}
+  '@fallow-cli/win32-arm64-msvc@4.3.0':
+    resolution: {integrity: sha512-nAeu+pR/Ok7Hab+Ly0KcN4HLi+rSMo4ZcjV9lNlXuUKiHl2ToitXN/nBGyJduMj1DdrP1paiplXZ7IpHs3m3AA==}
     cpu: [arm64]
     os: [win32]
 
-  '@fallow-cli/win32-x64-msvc@4.1.0':
-    resolution: {integrity: sha512-CL4nppmpWo1svGPodwBuNSHEWWU2WTV01LIlJD8RBkNy8uekFYU4HpaYHqC1t/4dkV3kYIhJUzC3lB6EYp13Jg==}
+  '@fallow-cli/win32-x64-msvc@4.3.0':
+    resolution: {integrity: sha512-shgG/Gs+MicSvJ/51aMoGpX3Kx8Gb/qx5wtDOGcgptX5RjS5bFqVjqtNZcoERpknuhqXusOik57cM9p2u6g0Ug==}
     cpu: [x64]
     os: [win32]
 
@@ -1055,54 +1055,54 @@ packages:
     resolution: {integrity: sha512-Hg01RhU1g50m5mYV73M5lBOjrbo2qh5Pofg5BZv40q3ibIPjWeKDXO3rFqFkPLJ455PTS547K6w9q6ci967R9g==}
     engines: {node: '>=20.19'}
 
-  '@tsrs/darwin-arm64@7.1.0':
-    resolution: {integrity: sha512-n+Wyajwi6dKXjlyUS7Qh3LVUbJTgUEi1y6C+/s0hMt+zzq/E5F0gtqC8WhUHbxhJeYFR7XFD3TzZVO/hC6n3Qg==}
+  '@tsrs/darwin-arm64@7.1.2':
+    resolution: {integrity: sha512-1njXPZcyRDs/7sLqUypT4WFFC3EhA46OwPE6eVM0ygdiCr3dK4meBfXplmAp9M28CHNF+6eBseSngX8cWLQZoQ==}
     engines: {node: '>=16.20.0'}
     cpu: [arm64]
     os: [darwin]
 
-  '@tsrs/darwin-x64@7.1.0':
-    resolution: {integrity: sha512-wN2Rc18yxrbfIg6GEultdmr7pGNlQYFUElk/5vpqJ0lhfjgb0oUhKHlucjLkDlhP85KoNuU6ZhSBTAyi5qQB4g==}
+  '@tsrs/darwin-x64@7.1.2':
+    resolution: {integrity: sha512-x4/K/ZuiJuiPdnMvFjZTWULrbtmE8+n4O8T/G3OtwaocOKJf+ILkD1J6H/+pjUrccdD8Le9jyT4uBDNOVOsfkw==}
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [darwin]
 
-  '@tsrs/linux-arm64-gnu@7.1.0':
-    resolution: {integrity: sha512-/Ej76GLto1RIHJsQIKnkCqis0aIVi6BK0Y5WE+ZOAXCTlHiOOZFoQJP4BelIF5hM3wcO430xw/SkemjiuILPJw==}
+  '@tsrs/linux-arm64-gnu@7.1.2':
+    resolution: {integrity: sha512-iXZ6NwjHJP/tJsIqwuzJihdUrFpHbvL0k4ai0sEeJkRLMMAK0g19vqUlEiGDyd+ppqEGDyn4xH10Dc9Gq0fs7w==}
     engines: {node: '>=16.20.0'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@tsrs/linux-arm64-musl@7.1.0':
-    resolution: {integrity: sha512-ZK48+7ARSUJUQyEXZIPZb0lEYJa8sBkKOMzQybIxZg64yjFTvGomKb66n8dOJ+lywCm74J7SpJ3YxeZ5JTdqxA==}
+  '@tsrs/linux-arm64-musl@7.1.2':
+    resolution: {integrity: sha512-mRgSntq7JuxZOp/EAIDKmf4HyUd8mkpYf7mzLWB8kMt8uPku4HXuTlUMikzEpessLdngyPk4/T1tTUkmciZjng==}
     engines: {node: '>=16.20.0'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@tsrs/linux-x64-gnu@7.1.0':
-    resolution: {integrity: sha512-V7kG7ZCcySzxBL5pGMbUhJjCkKvWqWLsnLijMHaaXMxTRl233RS2uezDWQEQPfn+fBtPSXDMCDmifLVh9G0Tvg==}
+  '@tsrs/linux-x64-gnu@7.1.2':
+    resolution: {integrity: sha512-J+k6dGGIWMjH1IjfhYzKYkU4o5A5daRT19K4+MZxm8dTDDOPOyIbU4klnDhQFAnVS9xEyTFKrdILhSQL2yfrmg==}
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@tsrs/linux-x64-musl@7.1.0':
-    resolution: {integrity: sha512-dWMDccdQ+/IRiwZ11dveCcTPSxAD+p97y8cYwa8gzolhITRUonSZeiHSZV5mTaCZ80yimL3BWWPjnAyMctFTrA==}
+  '@tsrs/linux-x64-musl@7.1.2':
+    resolution: {integrity: sha512-asoypyd3H5+IpS75ijOEzk8x34E59emN9mac+RE520vxCsYfIXB61TaLKEpfKOXM+WM4ZgIzif8qIzbo0yIv/A==}
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@tsrs/win32-arm64@7.1.0':
-    resolution: {integrity: sha512-FNWE/8OiAMT/319tn12G2hPGETL9oVcJcK7E6KZg2JcQIntRaqrlhWgcSB3TRlYNN2WVqcTZPzKT3LCF/qfYPg==}
+  '@tsrs/win32-arm64@7.1.2':
+    resolution: {integrity: sha512-ad7BgBeb6AwFoMopdypytJRqgZWZhQ5NwIPwXrBMR37utdC8kMyguVOKa7s7I5lRrfMBK/+Tv0pW/RK+UrnvzQ==}
     engines: {node: '>=16.20.0'}
     cpu: [arm64]
     os: [win32]
 
-  '@tsrs/win32-x64@7.1.0':
-    resolution: {integrity: sha512-t8CVwCVu05ytGwcYdUv488VlPK/bOIiyO/6M/HCXVrW6vB/g8Yu2V82tpiqDzrOwb3C3BcCkEHTcIUFJfvgnKQ==}
+  '@tsrs/win32-x64@7.1.2':
+    resolution: {integrity: sha512-A9Bttjj/wrXTaZoYsL4J9sCyHFRIjHXnVwtovB/xS9WzJ+RpeHYiJwy9ZiCADmc0UC03WsTeYS3bZqmqBvlJfw==}
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [win32]
@@ -1185,13 +1185,13 @@ packages:
   babel-plugin-react-compiler@1.0.0:
     resolution: {integrity: sha512-Ixm8tFfoKKIPYdCCKYTsqv+Fd4IJ0DQqMyEimo+pxUOMUR9cVPlwTrFt9Avu+3cb6Zp3mAzl+t1MrG2fxxKsxw==}
 
-  baseline-browser-mapping@2.11.46:
-    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
+  baseline-browser-mapping@2.11.47:
+    resolution: {integrity: sha512-DgQO4E9pKdgLSv5X5TutYIdi6tAgKmOPYHSw3QIIrGcJwuLRk6RiPSjiwhX99KLmXpJ8PCwRh4ROJAMedCgIWQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  browserslist@4.30.0:
-    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
+  browserslist@4.30.1:
+    resolution: {integrity: sha512-HgwQ8fqZzW2wTpHVOL9I2NB+cCNtwqidQvnFWLsGCCJv/un56bk1Wzh2fHJRsqtPxp7r88VqAW4Ktx7cXbvSKg==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -1234,8 +1234,8 @@ packages:
   diff@10.0.1:
     resolution: {integrity: sha512-fWUzbsVHDNoW/++dd0s3nrRiidk2uU12VJYV+km5D1KrDmYeBytG2aNcdHQqB/M2dHGBtrKAV2/sFVCvk1392w==}
 
-  electron-to-chromium@1.5.514:
-    resolution: {integrity: sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==}
+  electron-to-chromium@1.5.518:
+    resolution: {integrity: sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==}
 
   empathic@2.1.0:
     resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
@@ -1249,8 +1249,8 @@ packages:
     resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==}
     engines: {node: '>=6'}
 
-  fallow@4.1.0:
-    resolution: {integrity: sha512-1mN7NulAr/FisEt5hfS1oMqEWKGQpGAq3sN+jUztiogiXI9hhE9+EIbJ3GEXI2IzZp8+2EhPAerUFodh/Bt0GA==}
+  fallow@4.3.0:
+    resolution: {integrity: sha512-u9SHarjYExRpioEZttO/dS3SvpaHEAW/TX82jDrouDSHTiZ6PaHrzwTP6I8GXYr40Jd2lmHaPi6PgQKu4Fn9kg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1403,8 +1403,8 @@ packages:
     cpu: [x64, arm64]
     os: [win32]
 
-  node-releases@2.0.70:
-    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
+  node-releases@2.0.72:
+    resolution: {integrity: sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==}
     engines: {node: '>=18'}
 
   obug@3.0.0:
@@ -1491,10 +1491,10 @@ packages:
     resolution: {integrity: sha512-96vBb12rDvPPwdKUgWw1op3fGq8AVBFOr0IllbnM72yR5J9WWXF18cQ4g1XfDO7HCyh2dt70P3XdtyRayP8FWg==}
     engines: {node: '>=20'}
     peerDependencies:
-      seroval: 1.9.12
+      seroval: 1.9.14
 
-  seroval@1.9.12:
-    resolution: {integrity: sha512-sJu8ZdqN4hyo0IDIezc+1/Gi570hcNTfg1fD+sLKiAd2pX/Ap4jcYonlY0D0SBtBoS5lioor/cGyHZZXJtM+vA==}
+  seroval@1.9.14:
+    resolution: {integrity: sha512-1u/s7NHkPIX4yPuYcBYBOY0Af0sEGD3xYOAPLgKJFE5bhH/J3HUwrmp5hq1kuUZo2Y+rJ0+K+O28JEVycGsC9A==}
     engines: {node: '>=20'}
 
   sonner@2.0.8:
@@ -1529,8 +1529,8 @@ packages:
     resolution: {integrity: sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ==}
     engines: {node: ^20.0.0 || >=22.0.0}
 
-  tsrs@7.1.0:
-    resolution: {integrity: sha512-6jCusprYTL125HEU/mbIkbNgGSz7WUCS5Hc6hWdRMffyNhJLOp/C0g83wl6To6woL+zIc7PKpHbMWSkQU+1DFA==}
+  tsrs@7.1.2:
+    resolution: {integrity: sha512-RnZ/vZfYyLKB73T+XjI2NjOQB/rpAsuBPO3sJNrqPJ1rFtPSoyND/nBSqPhx4nBJx4SYNE4qO3KUeU6Xc3x+1g==}
     engines: {node: '>=16.20.0'}
     hasBin: true
 
@@ -1579,11 +1579,11 @@ packages:
       webpack:
         optional: true
 
-  update-browserslist-db@1.4.0:
-    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+  update-browserslist-db@1.4.1:
+    resolution: {integrity: sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==}
     hasBin: true
     peerDependencies:
-      browserslist: 4.30.0
+      browserslist: 4.30.1
 
   use-sync-external-store@1.7.0:
     resolution: {integrity: sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A==}
@@ -1724,7 +1724,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 7.29.7
       '@babel/helper-validator-option': 7.29.7
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       lru-cache: 5.1.1
       semver: 6.3.2
 
@@ -1732,7 +1732,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 8.1.5
       '@babel/helper-validator-option': 8.1.5
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       flru: 1.0.2
       verkit: 0.5.0
 
@@ -1855,28 +1855,28 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@fallow-cli/darwin-arm64@4.1.0':
+  '@fallow-cli/darwin-arm64@4.3.0':
     optional: true
 
-  '@fallow-cli/darwin-x64@4.1.0':
+  '@fallow-cli/darwin-x64@4.3.0':
     optional: true
 
-  '@fallow-cli/linux-arm64-gnu@4.1.0':
+  '@fallow-cli/linux-arm64-gnu@4.3.0':
     optional: true
 
-  '@fallow-cli/linux-arm64-musl@4.1.0':
+  '@fallow-cli/linux-arm64-musl@4.3.0':
     optional: true
 
-  '@fallow-cli/linux-x64-gnu@4.1.0':
+  '@fallow-cli/linux-x64-gnu@4.3.0':
     optional: true
 
-  '@fallow-cli/linux-x64-musl@4.1.0':
+  '@fallow-cli/linux-x64-musl@4.3.0':
     optional: true
 
-  '@fallow-cli/win32-arm64-msvc@4.1.0':
+  '@fallow-cli/win32-arm64-msvc@4.3.0':
     optional: true
 
-  '@fallow-cli/win32-x64-msvc@4.1.0':
+  '@fallow-cli/win32-x64-msvc@4.3.0':
     optional: true
 
   '@floating-ui/core@1.8.0':
@@ -2199,8 +2199,8 @@ snapshots:
       '@tanstack/history': 1.162.6
       cookie-es: 3.1.1
       isbot: 5.2.3
-      seroval: 1.9.12
-      seroval-plugins: 1.8.0(seroval@1.9.12)
+      seroval: 1.9.14
+      seroval-plugins: 1.8.0(seroval@1.9.14)
 
   '@tanstack/router-devtools-core@1.168.7(@tanstack/router-core@1.173.1)(csstype@3.2.3)':
     dependencies:
@@ -2262,28 +2262,28 @@ snapshots:
 
   '@tanstack/virtual-file-routes@1.162.1': {}
 
-  '@tsrs/darwin-arm64@7.1.0':
+  '@tsrs/darwin-arm64@7.1.2':
     optional: true
 
-  '@tsrs/darwin-x64@7.1.0':
+  '@tsrs/darwin-x64@7.1.2':
     optional: true
 
-  '@tsrs/linux-arm64-gnu@7.1.0':
+  '@tsrs/linux-arm64-gnu@7.1.2':
     optional: true
 
-  '@tsrs/linux-arm64-musl@7.1.0':
+  '@tsrs/linux-arm64-musl@7.1.2':
     optional: true
 
-  '@tsrs/linux-x64-gnu@7.1.0':
+  '@tsrs/linux-x64-gnu@7.1.2':
     optional: true
 
-  '@tsrs/linux-x64-musl@7.1.0':
+  '@tsrs/linux-x64-musl@7.1.2':
     optional: true
 
-  '@tsrs/win32-arm64@7.1.0':
+  '@tsrs/win32-arm64@7.1.2':
     optional: true
 
-  '@tsrs/win32-x64@7.1.0':
+  '@tsrs/win32-x64@7.1.2':
     optional: true
 
   '@types/babel__core@7.20.5':
@@ -2362,15 +2362,15 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.14
 
-  baseline-browser-mapping@2.11.46: {}
+  baseline-browser-mapping@2.11.47: {}
 
-  browserslist@4.30.0:
+  browserslist@4.30.1:
     dependencies:
-      baseline-browser-mapping: 2.11.46
+      baseline-browser-mapping: 2.11.47
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.514
-      node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+      electron-to-chromium: 1.5.518
+      node-releases: 2.0.72
+      update-browserslist-db: 1.4.1(browserslist@4.30.1)
 
   caniuse-lite@1.0.30001835: {}
 
@@ -2398,7 +2398,7 @@ snapshots:
 
   diff@10.0.1: {}
 
-  electron-to-chromium@1.5.514: {}
+  electron-to-chromium@1.5.518: {}
 
   empathic@2.1.0: {}
 
@@ -2409,18 +2409,18 @@ snapshots:
 
   escalade@3.2.0: {}
 
-  fallow@4.1.0:
+  fallow@4.3.0:
     dependencies:
       detect-libc: 2.1.2
     optionalDependencies:
-      '@fallow-cli/darwin-arm64': 4.1.0
-      '@fallow-cli/darwin-x64': 4.1.0
-      '@fallow-cli/linux-arm64-gnu': 4.1.0
-      '@fallow-cli/linux-arm64-musl': 4.1.0
-      '@fallow-cli/linux-x64-gnu': 4.1.0
-      '@fallow-cli/linux-x64-musl': 4.1.0
-      '@fallow-cli/win32-arm64-msvc': 4.1.0
-      '@fallow-cli/win32-x64-msvc': 4.1.0
+      '@fallow-cli/darwin-arm64': 4.3.0
+      '@fallow-cli/darwin-x64': 4.3.0
+      '@fallow-cli/linux-arm64-gnu': 4.3.0
+      '@fallow-cli/linux-arm64-musl': 4.3.0
+      '@fallow-cli/linux-x64-gnu': 4.3.0
+      '@fallow-cli/linux-x64-musl': 4.3.0
+      '@fallow-cli/win32-arm64-msvc': 4.3.0
+      '@fallow-cli/win32-x64-msvc': 4.3.0
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
@@ -2517,7 +2517,7 @@ snapshots:
   napi-windows-process-start-time@0.1.0:
     optional: true
 
-  node-releases@2.0.70: {}
+  node-releases@2.0.72: {}
 
   obug@3.0.0: {}
 
@@ -2618,11 +2618,11 @@ snapshots:
 
   semver@6.3.2: {}
 
-  seroval-plugins@1.8.0(seroval@1.9.12):
+  seroval-plugins@1.8.0(seroval@1.9.14):
     dependencies:
-      seroval: 1.9.12
+      seroval: 1.9.14
 
-  seroval@1.9.12: {}
+  seroval@1.9.14: {}
 
   sonner@2.0.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -2646,16 +2646,16 @@ snapshots:
 
   tinypool@2.2.0: {}
 
-  tsrs@7.1.0:
+  tsrs@7.1.2:
     optionalDependencies:
-      '@tsrs/darwin-arm64': 7.1.0
-      '@tsrs/darwin-x64': 7.1.0
-      '@tsrs/linux-arm64-gnu': 7.1.0
-      '@tsrs/linux-arm64-musl': 7.1.0
-      '@tsrs/linux-x64-gnu': 7.1.0
-      '@tsrs/linux-x64-musl': 7.1.0
-      '@tsrs/win32-arm64': 7.1.0
-      '@tsrs/win32-x64': 7.1.0
+      '@tsrs/darwin-arm64': 7.1.2
+      '@tsrs/darwin-x64': 7.1.2
+      '@tsrs/linux-arm64-gnu': 7.1.2
+      '@tsrs/linux-arm64-musl': 7.1.2
+      '@tsrs/linux-x64-gnu': 7.1.2
+      '@tsrs/linux-x64-musl': 7.1.2
+      '@tsrs/win32-arm64': 7.1.2
+      '@tsrs/win32-x64': 7.1.2
 
   tw-animate-css@1.5.0: {}
 
@@ -2673,9 +2673,9 @@ snapshots:
       rolldown: 1.6.0
       vite: 8.4.6(@types/node@26.6.12)(jiti@2.7.0)
 
-  update-browserslist-db@1.4.0(browserslist@4.30.0):
+  update-browserslist-db@1.4.1(browserslist@4.30.1):
     dependencies:
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       escalade: 3.2.0
       picocolors: 1.1.1
 
