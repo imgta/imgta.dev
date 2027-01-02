@@ -60,6 +60,8 @@ const PROJECTS: Project[] = [
     summary:
       "Lead full-stack engineer on eWARP, an agentic budget execution and project management platform for the Defense Innovation Unit (DIU) that resolves Congressional funding, purchase requests, vendor contracts, and financial reports into auditable records of commitments, obligations, and expenditures validated against OUSW(C) benchmarks and color-of-money availability periods.",
     techStack: ["React", "Next.js", "Django", "Celery", "FastAPI", "PostgreSQL", "Docker"],
+    startDate: "2026",
+    endDate: "2026",
     bullets: [
       {
         label: "architecture",
@@ -82,8 +84,6 @@ const PROJECTS: Project[] = [
         text: "Cut FedRAMP High deploy time from 2hrs to ~30min via toolchain modernization and Dockerfile pruning.",
       },
     ],
-    startDate: "2026-01",
-    endDate: "2026-07",
     links: {
       live: { href: "https://pryzm.io" },
     },
@@ -96,7 +96,8 @@ const PROJECTS: Project[] = [
     summary:
       "Co-founder, full-stack software engineer of an AI-powered blogging platform for converting and transforming videos, articles, and user input into SEO-optimized blog posts and content clusters.",
     techStack: ["Nuxt", "FastAPI", "Drizzle", "Stripe", "NGINX", "Docker", "Oracle", "Cloudflare"],
-    startDate: "2024-01-08",
+    startDate: "2024",
+    endDate: "2026",
     links: {
       live: { href: "https://videoblog.ai?utm_source=imgta.dev&utm_medium=referral" },
     },
@@ -187,30 +188,6 @@ function ProjectCard({ project }: { project: Project }) {
     return { href, label, title, Icon };
   });
 
-  //------------------------------------------------------------
-
-  const { startDate, endDate } = project;
-  const period: string[] = [];
-  // date-only ISO strings parse as UTC midnight; format in UTC so western timezones don't roll back a month
-  const timeZone = "UTC";
-
-  if (!endDate) {
-    period.push(formatDate(startDate, { format: "YYYY", timeZone }), "present");
-  } else if (endDate === startDate) {
-    period.push(formatDate(startDate, { format: "MMM YYYY", timeZone }));
-  } else {
-    const [startYr] = startDate.split("-");
-    const [endYr] = endDate.split("-");
-    const sameYear = startYr === endYr;
-
-    period.push(
-      formatDate(startDate, { format: sameYear ? "MMM" : "MMM YYYY", timeZone }),
-      formatDate(endDate, { format: "MMM YYYY", timeZone }),
-    );
-  }
-
-  //------------------------------------------------------------
-
   return (
     <Card className="gap-0 overflow-hidden border-none bg-card p-0 shadow-md">
       <section className={cn({ "pb-6": !project.covers })}>
@@ -267,7 +244,7 @@ function ProjectCard({ project }: { project: Project }) {
                 </>
               )}
               <time className="font-neuvetica text-[.825rem] tracking-wider text-muted-foreground/80 lowercase">
-                {period.length ? period.join(`–`) : period[0]}
+                {formatPeriod(project)}
               </time>
             </div>
 
@@ -457,4 +434,22 @@ function ProjectCovers({ covers, archived }: ProjectCoversProps) {
 
 function trackName(name: string) {
   return name.toLowerCase().replace(/\s+/g, "_");
+}
+
+/** Shows a month only for dates that include one: `"2025"` → `2025`, `"2025-07"` → `Jul 2025`. */
+function formatPeriod({ startDate, endDate }: Pick<Project, "startDate" | "endDate">) {
+  // date-only ISO strings parse as UTC midnight; format in UTC so western timezones don't roll back a month
+  const format = (date: string, pattern = date.includes("-") ? "MMM YYYY" : "YYYY") =>
+    formatDate(date, { format: pattern, timeZone: "UTC" });
+
+  if (!endDate) return `${format(startDate, "YYYY")}–present`;
+  if (endDate === startDate) return format(startDate);
+
+  const [startYear, startMonth] = startDate.split("-");
+  const [endYear, endMonth] = endDate.split("-");
+  if (startMonth && endMonth && startYear === endYear) {
+    return `${format(startDate, "MMM")}–${format(endDate)}`;
+  }
+
+  return `${format(startDate)}–${format(endDate)}`;
 }
