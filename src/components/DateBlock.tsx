@@ -1,17 +1,21 @@
+import { useState } from 'react';
+import { formatDate } from '@/utils/misc';
+
 interface DateBlockProps {
   date?: Date | string;
 }
 
 export function DateBlock({ date }: DateBlockProps) {
-  if (!date) date = new Date();
+  const [today] = useState(() => new Date());
+  // date-only strings parse as UTC midnight, so read a given date in UTC; today is the visitor's local day
+  const format = (pattern: string) =>
+    formatDate(date || today, { format: pattern, timeZone: date ? 'UTC' : undefined });
 
-  const d = typeof date === 'string' ? new Date(date) : date;
+  const YYYY = format('YYYY').split('');
+  const MMM = format('MMM').toUpperCase().split('');
+  const DD = format('DD').split('');
 
-  const YYYY = d.getFullYear().toString().split('');
-  const MMM = d.toLocaleString('en-US', { month: 'short' }).toUpperCase().split('');
-  const DD = d.getUTCDate().toString().padStart(2, '0').split('');
-
-  const isoDate = d.toISOString().split('T')[0];
+  const isoDate = format('YYYY-MM-DD');
 
   return (
     <time
